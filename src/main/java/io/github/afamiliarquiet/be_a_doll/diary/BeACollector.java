@@ -29,6 +29,7 @@ import net.minecraft.sounds.SoundEvents;
 import net.minecraft.world.item.Rarity;
 
 import java.util.List;
+import java.util.Optional;
 import java.util.function.Function;
 import java.util.function.UnaryOperator;
 
@@ -59,7 +60,7 @@ public class BeACollector {
 		.component(DataComponents.ENCHANTMENT_GLINT_OVERRIDE, true)
 		.component(DOLL_VARIANT_COMPONENT, BeADoll.Variant.REPRESSED)
 		.component(DataComponents.CONSUMABLE, new Consumable(
-			3.1f, ItemUseAnimation.EAT, SoundEvents.GENERIC_EAT, true,
+			3.1f, ItemUseAnimation.EAT, Optional.of(SoundEvents.GENERIC_EAT), true,
 			List.of(
 				new ApplyStatusEffectsConsumeEffect(new MobEffectInstance(BeAWitch.FRAGMENTED, 7200, 5)),
 				new ApplyStatusEffectsConsumeEffect(new MobEffectInstance(MobEffects.INSTANT_DAMAGE, 1, 0)),

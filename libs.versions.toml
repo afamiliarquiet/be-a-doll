@@ -1,10 +1,10 @@
 [versions]
-loom = "1.17-SNAPSHOT"
+loom = "1.20-SNAPSHOT"
 minotaur = "2.+"
 
-mc = "26.3"
-fl = "0.19.5"
-fapi = "0.160.5+26.3"
+mc = "26.4"
+fl = "0.20.0"
+fapi = "0.169.2+26.4"
 
 [plugins]
 loom = { id = "net.fabricmc.fabric-loom", version.ref = "loom" }

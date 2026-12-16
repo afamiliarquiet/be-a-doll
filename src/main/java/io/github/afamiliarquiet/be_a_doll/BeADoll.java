@@ -65,7 +65,7 @@ public class BeADoll implements ModInitializer {
 	public enum Variant implements StringRepresentable {
 		REPRESSED(0, "player",
 			ItemTags.ANVIL, Items.ANVIL,
-			SoundEvents.ANVIL_FALL,
+			SoundEvents.ANVIL_LAND,
 			Identifier.fromNamespaceAndPath("missing", "texture"), Identifier.fromNamespaceAndPath("missing", "texture"), Identifier.fromNamespaceAndPath("missing", "texture")), // gonna look really silly in your throat.
 		WOODEN(1, "wooden",
 			BeAResearcher.WOODEN_DOLL_CARE_MATERIALS, Items.STICK,
